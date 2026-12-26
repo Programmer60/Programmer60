@@ -61,15 +61,15 @@
 ## 📊 GitHub Activity
 
 <div align="center">
-
+ 
 <img src="https://streak-stats.demolab.com?user=Programmer60&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Programmer60&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
-
+ 
+ 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Programmer60/Programmer60/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/Programmer60/Programmer60/output/snake.svg" alt="Contribution snake" />
 </picture>
-
-
+ 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
+ 
 </div>
