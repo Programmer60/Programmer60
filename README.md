@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)]([https://linkedin.com/in/shivam-mishra](https://www.linkedin.com/in/shivam-mishra-813986313/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-mishra-813986313/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mishrashivam7465@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=Programmer60&style=for-the-badge&color=2c5364)
 
@@ -71,6 +71,5 @@
   <img src="https://raw.githubusercontent.com/Programmer60/Programmer60/output/snake.svg" alt="Contribution snake" />
 </picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="" />
 
 </div>
